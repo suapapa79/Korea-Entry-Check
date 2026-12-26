@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://suapapa79.github.io/korea-entry-check/sitemap.xml
+Sitemap: https://suapapa79.github.io/Korea-Entry-Check/sitemap.xml

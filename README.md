@@ -2,8 +2,8 @@
 
 Free single-file landing page + quick 5-Gate checklist preview for **Korea Market Entry Gate Check** (v0.2.0).
 
-**Status:** deploy-ready · target URL `https://suapapa79.github.io/korea-entry-check/`
-**Target repo:** public GitHub repo `korea-entry-check` → GitHub Pages (`main` / root)
+**Status:** pushed to `main` · target URL `https://suapapa79.github.io/Korea-Entry-Check/` (GitHub Pages path is case-sensitive — use the repo's exact case)
+**Target repo:** public GitHub repo `Korea-Entry-Check` → GitHub Pages (`main` / root)
 **Cost:** $0 (GitHub Pages free plan)
 **Self-contained:** this folder covers only Korea Market Entry Gate Check — no links or references to unrelated products or sites.
 
@@ -48,11 +48,11 @@ Or open `index.html` directly in a browser.
 
 ## Deploy to GitHub Pages ($0)
 
-1. Create a new **public** repository, suggested name `korea-entry-check`.
+1. Create a new **public** repository named `Korea-Entry-Check` (the Pages URL path matches this case exactly).
 2. Upload the contents of this `deploy/` folder to the repository root (`index.html`, `robots.txt`, `sitemap.xml`, `.nojekyll`, `README.md`).
 3. Repository → **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/ (root)` → Save**.
-4. After 1–2 minutes: `https://suapapa79.github.io/korea-entry-check/`.
-5. If the repo name differs from `korea-entry-check`, replace the site URL in these 5 places before uploading:
+4. After 1–2 minutes: `https://suapapa79.github.io/Korea-Entry-Check/`.
+5. If the repo name differs from `Korea-Entry-Check`, replace the site URL in these 5 places (and keep the repo's exact letter case, since GitHub Pages paths are case-sensitive):
    - `index.html` → `<link rel="canonical" href="...">`
    - `index.html` → `<meta property="og:url" content="...">`
    - `index.html` → JSON-LD `"url"` (WebPage)
